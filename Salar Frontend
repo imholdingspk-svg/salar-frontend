@@ -1,0 +1,29 @@
+salar-frontend/
+  .env.example
+  next.config.ts
+  package.json
+  postcss.config.js
+  tailwind.config.ts
+  tsconfig.json
+  src/
+    app/
+      layout.tsx
+      page.tsx
+      properties/page.tsx
+      properties/[slug]/page.tsx
+      api/lead/route.ts
+      sitemap.xml/route.ts
+      robots.txt/route.ts
+    components/
+      ui/* (shadcn generated)
+      PropertyCard.tsx
+      Filters.tsx
+      LeadForm.tsx
+      Shell.tsx
+    lib/
+      api.ts
+      types.ts
+      seo.ts
+      csp.ts
+    styles/globals.css
+    middleware.ts
